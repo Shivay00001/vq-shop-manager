@@ -1,5 +1,7 @@
 # 🏪 VQ Shop Manager
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Offline-first inventory + billing web app for small Indian shops. Single-page app, **no backend, no build step, $0 cost** — just open `index.html` in a browser.
 
 ## Features
